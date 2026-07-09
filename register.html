@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register — QuizCraft</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/auth.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit">Quiz<span>Craft</span></a></div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-btn">Browse</a>
+      <a href="login.html" class="nav-btn primary">Login</a>
+    </div>
+  </nav>
+
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <div class="auth-icon">🚀</div>
+      <h2>Create account</h2>
+      <p>Join QuizCraft to start building and taking quizzes.</p>
+
+      <div class="form-group">
+        <label for="regName">Full Name</label>
+        <input type="text" id="regName" placeholder="Your full name"/>
+      </div>
+      <div class="form-group">
+        <label for="regUser">Username</label>
+        <input type="text" id="regUser" placeholder="Choose a username"/>
+      </div>
+      <div class="form-group">
+        <label for="regPass">Password</label>
+        <input type="password" id="regPass" placeholder="Choose a password"/>
+      </div>
+
+      <div class="error-msg" id="regError">Username already taken. Try another.</div>
+
+      <button class="auth-submit" onclick="doRegister()">Create Account</button>
+
+      <div class="auth-switch">
+        Already have an account? <a href="login.html">Sign in</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Results — QuizCraft</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/results.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit">Quiz<span>Craft</span></a></div>
+    <div class="nav-links">
+      <span class="user-badge" id="userBadge"></span>
+      <a href="index.html" class="nav-btn">Browse Quizzes</a>
+      <button class="nav-btn" id="logoutBtn" onclick="logout()" style="display:none">Log Out</button>
+    </div>
+  </nav>
+
+  <div class="results-wrap">
+
+    <!-- Score Ring -->
+    <div class="score-ring">
+      <svg viewBox="0 0 160 160" width="160" height="160">
+        <circle class="bg-circle" cx="80" cy="80" r="70"/>
+        <circle class="progress-circle" id="scoreCircle" cx="80" cy="80" r="70"/>
+      </svg>
+      <div class="score-center">
+        <div class="score-pct" id="scorePct">0%</div>
+        <div class="score-label">score</div>
+      </div>
+    </div>
+
+    <div class="results-title" id="resultsTitle">Quiz Complete!</div>
+    <div class="results-sub" id="resultsSub"></div>
+
+    <!-- Stats Row -->
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-num" id="statCorrect">0</div>
+        <div class="stat-label">Correct</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="statWrong">0</div>
+        <div class="stat-label">Wrong</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="statTotal">0</div>
+        <div class="stat-label">Total</div>
+      </div>
+    </div>
+
+    <!-- Answer Review -->
+    <div class="answers-review">
+      <div class="review-heading">Answer Review</div>
+      <div id="answersReview"></div>
+    </div>
+
+    <!-- Actions -->
+    <div class="result-actions">
+      <a href="index.html" class="btn-big outline">← Browse More</a>
+      <button class="btn-big teal" onclick="retakeQuiz()">Retake Quiz</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/results.js"></script>
+</body>
+</html>

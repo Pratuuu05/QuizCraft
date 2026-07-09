@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Create Quiz — QuizCraft</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/create.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit">Quiz<span>Craft</span></a></div>
+    <div class="nav-links">
+      <span class="user-badge" id="userBadge"></span>
+      <a href="index.html" class="nav-btn">Browse</a>
+      <button class="nav-btn" id="logoutBtn" onclick="logout()" style="display:none">Log Out</button>
+    </div>
+  </nav>
+
+  <div class="create-wrap">
+    <div class="create-header">
+      <h2>Create a Quiz</h2>
+      <p>Fill in your quiz details, add questions with multiple-choice options, and publish for everyone to take.</p>
+    </div>
+
+    <!-- STEP 1: Quiz Details -->
+    <div class="card-section">
+      <h3><span class="step-badge">1</span> Quiz Details</h3>
+      <div class="form-group">
+        <label for="quizTitle">Quiz Title</label>
+        <input type="text" id="quizTitle" placeholder="e.g. General Knowledge Challenge"/>
+      </div>
+      <div class="form-group">
+        <label for="quizDesc">Description</label>
+        <textarea id="quizDesc" placeholder="Brief description of what this quiz covers..."></textarea>
+      </div>
+    </div>
+
+    <!-- STEP 2: Questions -->
+    <div class="card-section">
+      <h3><span class="step-badge">2</span> Questions</h3>
+      <div id="questionsContainer">
+        <!-- Questions injected by JS -->
+      </div>
+      <button class="add-q-btn" onclick="addQuestion()">+ Add Another Question</button>
+    </div>
+
+    <!-- PUBLISH -->
+    <div class="publish-row">
+      <button class="btn-secondary" onclick="window.location.href='index.html'">Cancel</button>
+      <button class="publish-btn" onclick="publishQuiz()">Publish Quiz →</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/create.js"></script>
+</body>
+</html>

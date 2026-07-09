@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Take Quiz — QuizCraft</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/quiz.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit">Quiz<span>Craft</span></a></div>
+    <div class="nav-links">
+      <span class="user-badge" id="userBadge"></span>
+      <a href="index.html" class="nav-btn">← Exit Quiz</a>
+    </div>
+  </nav>
+
+  <div class="take-wrap">
+    <!-- Progress -->
+    <div class="quiz-progress-bar">
+      <div class="quiz-progress-fill" id="progressFill"></div>
+    </div>
+    <div class="q-counter" id="qCounter">Question 1 of 5</div>
+
+    <!-- Quiz Title -->
+    <div class="quiz-title-label" id="quizTitleLabel"></div>
+
+    <!-- Question -->
+    <div class="q-text" id="qText">Loading...</div>
+
+    <!-- Choices -->
+    <div class="choices" id="choicesContainer"></div>
+
+    <!-- Next Button -->
+    <button class="next-btn" id="nextBtn" onclick="nextQuestion()">Next →</button>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

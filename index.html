@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QuizCraft — Online Quiz Maker</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Quiz<span>Craft</span></div>
+    <div class="nav-links">
+      <span class="user-badge" id="userBadge"></span>
+      <a href="index.html" class="nav-btn active">Browse</a>
+      <a href="create.html" class="nav-btn" id="createNavBtn">Create Quiz</a>
+      <a href="login.html" class="nav-btn primary" id="authBtn">Login</a>
+      <button class="nav-btn" id="logoutBtn" onclick="logout()" style="display:none">Log Out</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">✦ Build · Share · Learn</div>
+    <h1>Create quizzes<br>that <em>actually stick</em></h1>
+    <p>Build interactive quizzes in minutes. Share with anyone. Get instant results and detailed score breakdowns.</p>
+    <div class="hero-actions">
+      <a href="create.html" class="btn-big teal" id="heroCreateBtn">Start Creating →</a>
+      <a href="#quiz-section" class="btn-big outline">Browse Quizzes</a>
+    </div>
+  </section>
+
+  <!-- QUIZ LISTING -->
+  <section class="quiz-section" id="quiz-section">
+    <h2 class="section-title">Available Quizzes</h2>
+    <div class="quiz-cards" id="quizList">
+      <!-- Rendered by JS -->
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
